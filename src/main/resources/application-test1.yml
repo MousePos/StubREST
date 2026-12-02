@@ -1,0 +1,6 @@
+server:
+  port: 7770
+
+app:
+  processing:
+    delete-delay: 2

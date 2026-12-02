@@ -1,0 +1,43 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: microcredit-stub
+
+  datasource:
+    url: jdbc:h2:mem:microcreditdb
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: false
+
+logging:
+  file:
+    name: logs/microcredit-stub.log
+  level:
+    root: INFO
+    ru.example.microcredit_stub: INFO
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+
+  endpoint:
+    health:
+      show-details: always
+
+app:
+  processing:
+    delete-delay: 1
