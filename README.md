@@ -26,7 +26,7 @@ HTTP-заглушка системы процессинга микрокреди
 Клонировать репозиторий:
 
 ```bash
-git clone <URL_РЕПОЗИТОРИЯ>
+git clone https://github.com/MousePos/StubREST.git
 cd StubREST
 ```
 
